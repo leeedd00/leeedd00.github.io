@@ -1,9 +1,9 @@
 ---
-title: 2026 동남권 대학생 창업 & 아이디어톤 경진대회 최우수상 — AI 행사 운영 플랫폼 「ON:CUE」
+title: "2026 동남권 대학생 창업 & 아이디어톤 경진대회: 최우수상"
 order: 0
 category: 수상
 rank: 최우수상
-when: 2026.11
+when: "2026"
 org: 경상국립대학교 창업지원단 · 진주보건대 · 연암공대 · 거제대 앵커사업단
 team: 4인 팀 「에스플러스 (SPLUS+)」 (팀장 · 개발 · 현장 운영)
 summary: 행사 스태프가 휴대폰에 대고 말하면 AI가 받아 적어 돌발 상황 카드로 정리하고, 공공 안전 기준에 따라 처리 순서와 보낼 인력을 제안하는 행사 운영 플랫폼입니다. 팀장으로 기획과 개발을 이끌어 접수부터 본선까지 3주 반 만에 MVP를 완성했고, A트랙(동남권 대학생 창업경진대회)에서 최우수상을 받았습니다.
@@ -11,7 +11,7 @@ thumbnail: /assets/img/awards/oncue-2026.jpg
 stack: [Python, FastAPI, WebSocket, faster-whisper, Qwen2.5 7B · Ollama, SQLite, HTML · CSS · JavaScript, Gemini API]
 photos:
   - src: /assets/img/awards/oncue-board.jpg
-    caption: 본부 상황판 — 구역 지도, 돌발 상황 카드(응급 긴급 · 혼잡), 재배치 제안과 승인 버튼. 지도는 진주남강유등축제 배치도를 예시로 사용
+    caption: "본부 상황판: 구역 지도, 돌발 상황 카드(응급 긴급 · 혼잡), 재배치 제안과 승인 버튼. 지도는 진주남강유등축제 배치도를 예시로 사용"
 ---
 
 ## 문제

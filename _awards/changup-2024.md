@@ -1,16 +1,16 @@
 ---
-title: 동남권 창업동아리 시제품 품평회 특별상 · 장려상 — 영양소 양갱 「SS」
+title: "2024 교내 창업동아리 시제품 품평회: 특별상 · 장려상"
 order: 4
 category: 수상
 rank: 특별상 · 장려상
-when: 2024.12
+when: "2024"
 org: 경상국립대학교 창업중심대학사업단 · LINC 3.0 사업단
 team: 4인 팀 「SS (Silver Spoonful)」 (대표)
 summary: 노인에게 부족하기 쉬운 영양소를 채운 무설탕 양갱을 기획·제작해 동남권 창업동아리 시제품 품평회에서 특별상과 장려상을 받았습니다.
 thumbnail: /assets/img/awards/changup-2024.jpg
 photos:
   - src: /assets/img/awards/yanggaeng.jpg
-    caption: 영양소 양갱 시제품 — 비타민 A · B · D, 칼슘, 단백질을 채우고 설탕 대신 알룰로스 사용
+    caption: "영양소 양갱 시제품: 비타민 A · B · D, 칼슘, 단백질을 채우고 설탕 대신 알룰로스 사용"
 ---
 
 ## 개요

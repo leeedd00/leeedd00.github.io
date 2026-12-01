@@ -11,9 +11,9 @@ stack: [Python, Pandas, scikit-learn, LightGBM, Genetic Algorithm, Simulated Ann
 thumbnail: /assets/img/purdue/certificate.jpg
 photos:
   - src: /assets/img/purdue/presentation.jpg
-    caption: ML 발표 — 옥수수 수확량의 기술 추세와 연도별 기상 충격 분리
+    caption: "ML 발표: 옥수수 수확량의 기술 추세와 연도별 기상 충격 분리"
   - src: /assets/img/purdue/optimization_talk.jpg
-    caption: 최적화 발표 — Metaheuristics for Optimizing Crop Reallocation Under Climate Change (Team 07)
+    caption: "최적화 발표: Metaheuristics for Optimizing Crop Reallocation Under Climate Change (Team 07)"
 links:
   - label: GitHub
     url: "( 빈칸: 팀 코드 저장소 URL )"
@@ -52,11 +52,11 @@ links:
 <div class="chart-row">
   <figure class="chart">
     <img src="/assets/img/purdue/extreme_gdd.png" alt="고온(30℃ 이상) 노출량과 수확량의 관계" loading="lazy">
-    <figcaption>고온 노출량 vs 수확량 — 임계치를 넘으면 급격히 꺾이는 비선형 반응</figcaption>
+    <figcaption>고온 노출량 vs 수확량: 임계치를 넘으면 급격히 꺾이는 비선형 반응</figcaption>
   </figure>
   <figure class="chart">
     <img src="/assets/img/purdue/feature_importance.png" alt="피처 중요도" loading="lazy">
-    <figcaption>Permutation 피처 중요도 — 연도(기술 추세), 토양 pH, 온도 변수 순</figcaption>
+    <figcaption>Permutation 피처 중요도: 연도(기술 추세), 토양 pH, 온도 변수 순</figcaption>
   </figure>
 </div>
 

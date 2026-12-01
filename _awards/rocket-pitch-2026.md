@@ -1,16 +1,16 @@
 ---
-title: 제24회 경상국립대학교 로켓피치 경연대회 최우수상 — 생분해성 에기 「블루루프」
+title: "2026 제24회 경상국립대학교 로켓피치 경연대회: 최우수상"
 order: 1
 category: 수상
 rank: 최우수상
-when: 2026.11
+when: "2026"
 org: 경상국립대학교
 team: 3인 팀 「응에응에」 (데이터 · 시장 분석)
 summary: 주꾸미 · 갑오징어 낚시용 에기의 몸통(PBS 수지)뿐 아니라 바늘 · 고리(Mg-Zn-Ca-Sr 합금)까지 바다에서 분해되는 생분해성 에기입니다. 팀원의 특허 출원 기술을 사업 아이템으로 다듬으면서 시장 규모 · 가격 · 원가 · 손익분기 분석을 맡았고, 본심사에서 최우수상을 받았습니다.
 thumbnail: /assets/img/awards/blueloop-2026.jpg
 photos:
-  - src: /assets/img/awards/blueloop-section.jpg
-    caption: 3D 단면 — PBS 생분해 수지 몸통, 가운데 떡밥 주입 공간, Mg 합금 바늘 · 고리 (특허 10-2023-0168878 구조)
+  - src: /assets/img/awards/blueloop-concept.jpg
+    caption: "특허 구조 개념도: 생분해 수지 몸통 속에 떡밥(집어제)을 넣고, 바늘 · 고리는 생분해 합금으로. 실제 에기 외형은 시제품 단계에서 확정"
 ---
 
 ## 문제

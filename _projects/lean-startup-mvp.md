@@ -1,5 +1,5 @@
 ---
-title: 동남권 린스타트업 스쿨 — 재고관리 앱 MVP 외주 발주 · 관리
+title: "동남권 린스타트업 스쿨: 재고관리 앱 MVP 외주 발주 · 관리"
 order: 3
 roles: [PM, 기획]
 category: 창업 · 외주 프로젝트 관리
@@ -22,7 +22,7 @@ MVP에 꼭 필요한 기능만 골라 요구사항을 문서로 정의했습니�
 | 구분 | 요구사항 |
 |------|----------|
 | 기능 | 식자재 가격 확인 모듈 (KAMIS 농산물 시세 API 연동) |
-| 기능 | 원클릭 발주 — 재고 수량에 따라 색상으로 안내, 주문 버튼을 누르면 해당 업체에 주문 문자 발송 |
+| 기능 | 원클릭 발주: 재고 수량에 따라 색상으로 안내, 주문 버튼을 누르면 해당 업체에 주문 문자 발송 |
 | 기능 | 챗봇형 고객응대(Keeping Bot) UI |
 | 기능 | 관리자 백오피스(웹 대시보드) |
 | 인터페이스 | 상품 등록 · 입출고 · 재고 현황 UI, 홈 화면과 재고관리 페이지 |
@@ -35,7 +35,7 @@ MVP에 꼭 필요한 기능만 골라 요구사항을 문서로 정의했습니�
 - 2025.12.01 – 04 앱 개발, 12.04 – 05 피드백 반영 · 수정
 - 결과보고서 검토, 안드로이드 APK 설치파일과 원본 소스코드 인수, 1주 유지보수 지원 확인
 
-<figure class="chart"><img src="/assets/img/keeping/autoful_mvp.jpg" alt="MVP 앱 화면" loading="lazy"><figcaption>납품된 MVP 「오늘의 발주」 — 재고 목록과 KAMIS 시세 예측 화면</figcaption></figure>
+<figure class="chart"><img src="/assets/img/keeping/autoful_mvp.jpg" alt="MVP 앱 화면" loading="lazy"><figcaption>납품된 MVP 「오늘의 발주」: 재고 목록과 KAMIS 시세 예측 화면</figcaption></figure>
 
 ## 배운 점
 

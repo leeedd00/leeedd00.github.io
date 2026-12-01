@@ -1,5 +1,5 @@
 ---
-title: Keeping 1차 — 웹 재고 · 발주 자동화 플랫폼
+title: "Keeping 1차: 웹 재고 · 발주 자동화 플랫폼"
 order: 2
 roles: [AI, Backend, Web]
 category: 웹 플랫폼 · 수요예측
@@ -24,14 +24,14 @@ thumbnail: /assets/img/keeping/web/purchase.jpg
 
 ## 서비스 구성
 
-웹(상품 등록 · 재고 관리 · 발주 흐름) — FastAPI API 서버(인증 · 데이터 통합) — AI 모듈(KAMIS 농수산물 유통정보, 기상청, CSI 소비자심리지수 연동 수요예측). 로그인 · 회원가입, 재고 관리, 상품 판매 · 구매, 관리자 대시보드, Gemini 챗봇까지 구현했습니다.
+웹(상품 등록 · 재고 관리 · 발주 흐름) → FastAPI API 서버(인증 · 데이터 통합) → AI 모듈(KAMIS 농수산물 유통정보, 기상청, CSI 소비자심리지수 연동 수요예측). 로그인 · 회원가입, 재고 관리, 상품 판매 · 구매, 관리자 대시보드, Gemini 챗봇까지 구현했습니다.
 
 <div class="chart-row">
-  <figure class="chart"><img src="/assets/img/keeping/web/admin.jpg" alt="관리자 대시보드" loading="lazy"><figcaption>관리자 대시보드 — 사용자 · 재고 · 대화 현황과 사용자 관리</figcaption></figure>
-  <figure class="chart"><img src="/assets/img/keeping/web/purchase.jpg" alt="상품 구매" loading="lazy"><figcaption>상품 구매 — 공급업체별 식자재 검색과 장바구니</figcaption></figure>
+  <figure class="chart"><img src="/assets/img/keeping/web/admin.jpg" alt="관리자 대시보드" loading="lazy"><figcaption>관리자 대시보드: 사용자 · 재고 · 대화 현황과 사용자 관리</figcaption></figure>
+  <figure class="chart"><img src="/assets/img/keeping/web/purchase.jpg" alt="상품 구매" loading="lazy"><figcaption>상품 구매: 공급업체별 식자재 검색과 장바구니</figcaption></figure>
 </div>
 
-<figure class="chart"><img src="/assets/img/keeping/web/filter.jpg" alt="검색 필터" loading="lazy"><figcaption>검색 필터 — 카테고리 · 가격 · 지역 · 평점 · 태그</figcaption></figure>
+<figure class="chart"><img src="/assets/img/keeping/web/filter.jpg" alt="검색 필터" loading="lazy"><figcaption>검색 필터: 카테고리 · 가격 · 지역 · 평점 · 태그</figcaption></figure>
 
 ## 수요예측: 도매시장 데이터를 매장 단위 수요로
 
@@ -54,4 +54,4 @@ thumbnail: /assets/img/keeping/web/purchase.jpg
 ## 배운 점
 
 - 모델보다 데이터가 먼저였습니다. 거시 시세를 매장 단위로 바꾸는 전처리를 제대로 하고 나서야 모델 성능이 실용 수준(MAPE 16%)에 올라왔습니다.
-- 웹으로 만든 뒤 사장님이 실제로 쓰는 환경은 매장 안 휴대폰이라는 것을 확인했습니다. 같은 시기 [린스타트업 스쿨](/projects/lean-startup-mvp/)에서 모바일 MVP를 외주로 검증했고, 2차에서 모바일 앱으로 다시 만들었습니다 → [Keeping 2차 — AI 매장 비서 앱](/projects/keeping/)
+- 웹으로 만든 뒤 사장님이 실제로 쓰는 환경은 매장 안 휴대폰이라는 것을 확인했습니다. 같은 시기 [린스타트업 스쿨](/projects/lean-startup-mvp/)에서 모바일 MVP를 외주로 검증했고, 2차에서 모바일 앱으로 다시 만들었습니다 → [Keeping 2차: AI 매장 비서 앱](/projects/keeping/)

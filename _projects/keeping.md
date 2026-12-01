@@ -1,5 +1,5 @@
 ---
-title: Keeping 2차 — AI 매장 비서 앱
+title: "Keeping 2차: AI 매장 비서 앱"
 order: 1
 roles: [Backend, AI, Mobile]
 category: 모바일 앱 · AI 에이전트 · 수요예측
@@ -35,30 +35,30 @@ thumbnail: /assets/img/keeping.png
 | 2025.09 – 2025.12 | 1차 · 웹 버전 | 3인 | 웹 플랫폼과 수요예측 파이프라인 → [1차 프로젝트 보기](/projects/keeping-web/) |
 | 2025.11 – 2025.12 | 린스타트업 스쿨 MVP | 팀 Autoful | 모바일 MVP 앱 외주 발주 · 검수 → [프로젝트 보기](/projects/lean-startup-mvp/) |
 | 2026.03 – 2026.06 | **2차 · 모바일 고도화 (이 페이지)** | 5인 | Expo 앱으로 재구축. AI 발주 엔진, POS 연동, 거래처 · 결제 · 자동 입고, 온보딩 |
-| 2026.07 | 모두의 창업 1차 1라운드 선발 | — | 정부 창업 지원 프로그램(modoo.or.kr)에 Keeping으로 지원해 1라운드 선발 |
+| 2026.07 | 모두의 창업 1차 1라운드 선발 | - | 정부 창업 지원 프로그램(modoo.or.kr)에 Keeping으로 지원해 1라운드 선발 |
 
 ## 앱 화면
 
 <div class="screens">
-  <figure><img src="/assets/img/keeping/screens/01_home.jpg" alt="홈" loading="lazy"><figcaption><b>홈</b> — 이번 주 AI 발주 제안서, 재고 상태(충분/주의/위험), 긴급 발주 품목, 경남 수요 영향 이벤트</figcaption></figure>
-  <figure><img src="/assets/img/keeping/screens/02_orders.jpg" alt="발주 — AI 발주 초안" loading="lazy"><figcaption><b>발주 — AI 발주 초안</b> — 품목별 발주량과 근거(예측 수요 · 안전재고 · 소비기한 · 폐기위험)를 보여주고 전체 승인으로 장바구니 구성</figcaption></figure>
-  <figure><img src="/assets/img/keeping/screens/03_inventory.jpg" alt="재고" loading="lazy"><figcaption><b>재고</b> — 품목별 현재고 · 소비기한 D-day · 상태 색상, 입고/차감 처리와 바코드 스캔</figcaption></figure>
-  <figure><img src="/assets/img/keeping/screens/04_forecast.jpg" alt="수요예측" loading="lazy"><figcaption><b>수요예측</b> — 재료별 주간 소요량 · 현재고 · 폐기 예정량과 폐기 위험 등급</figcaption></figure>
-  <figure><img src="/assets/img/keeping/screens/05_cart.jpg" alt="장바구니" loading="lazy"><figcaption><b>장바구니</b> — 승인한 발주 초안이 거래처 단가로 자동 구성됨</figcaption></figure>
-  <figure><img src="/assets/img/keeping/screens/06_checkout.jpg" alt="결제" loading="lazy"><figcaption><b>결제</b> — 거래처 계좌 정보와 품목 합계, 결제 확정 시 재고 자동 입고</figcaption></figure>
-  <figure><img src="/assets/img/keeping/screens/07_chatbot.jpg" alt="AI 챗봇" loading="lazy"><figcaption><b>AI 챗봇</b> — 재고 확인 · 장바구니 담기 · 발주 계획 수립을 자연어로 요청</figcaption></figure>
-  <figure><img src="/assets/img/keeping/screens/08_vendors.jpg" alt="거래처 관리" loading="lazy"><figcaption><b>거래처 관리</b> — 거래처 계좌 · 취급 품목 · 단가 등록</figcaption></figure>
-  <figure><img src="/assets/img/keeping/screens/09_recipes.jpg" alt="레시피" loading="lazy"><figcaption><b>레시피</b> — 메뉴별 재료 구성(BOM). POS 판매 시 이 기준으로 재고 차감</figcaption></figure>
-  <figure><img src="/assets/img/keeping/screens/10_sales.jpg" alt="판매량 입력" loading="lazy"><figcaption><b>판매량 입력</b> — POS 연동 전 수동 판매 입력 — 재고 차감과 수요 학습 데이터로 반영</figcaption></figure>
-  <figure><img src="/assets/img/keeping/screens/11_store.jpg" alt="내 가게 관리" loading="lazy"><figcaption><b>내 가게 관리</b> — 업종 · 좌석 수 · 상권 유형 등 수요예측에 쓰이는 매장 정보</figcaption></figure>
-  <figure><img src="/assets/img/keeping/screens/12_profile.jpg" alt="프로필" loading="lazy"><figcaption><b>프로필</b> — 계정 · 매장 · 지역 설정</figcaption></figure>
+  <figure><img src="/assets/img/keeping/screens/01_home.jpg" alt="홈" loading="lazy"><figcaption><b>홈</b>: 이번 주 AI 발주 제안서, 재고 상태(충분/주의/위험), 긴급 발주 품목, 경남 수요 영향 이벤트</figcaption></figure>
+  <figure><img src="/assets/img/keeping/screens/02_orders.jpg" alt="발주 (AI 발주 초안)" loading="lazy"><figcaption><b>발주 (AI 발주 초안)</b>: 품목별 발주량과 근거(예측 수요 · 안전재고 · 소비기한 · 폐기위험)를 보여주고 전체 승인으로 장바구니 구성</figcaption></figure>
+  <figure><img src="/assets/img/keeping/screens/03_inventory.jpg" alt="재고" loading="lazy"><figcaption><b>재고</b>: 품목별 현재고 · 소비기한 D-day · 상태 색상, 입고/차감 처리와 바코드 스캔</figcaption></figure>
+  <figure><img src="/assets/img/keeping/screens/04_forecast.jpg" alt="수요예측" loading="lazy"><figcaption><b>수요예측</b>: 재료별 주간 소요량 · 현재고 · 폐기 예정량과 폐기 위험 등급</figcaption></figure>
+  <figure><img src="/assets/img/keeping/screens/05_cart.jpg" alt="장바구니" loading="lazy"><figcaption><b>장바구니</b>: 승인한 발주 초안이 거래처 단가로 자동 구성됨</figcaption></figure>
+  <figure><img src="/assets/img/keeping/screens/06_checkout.jpg" alt="결제" loading="lazy"><figcaption><b>결제</b>: 거래처 계좌 정보와 품목 합계, 결제 확정 시 재고 자동 입고</figcaption></figure>
+  <figure><img src="/assets/img/keeping/screens/07_chatbot.jpg" alt="AI 챗봇" loading="lazy"><figcaption><b>AI 챗봇</b>: 재고 확인 · 장바구니 담기 · 발주 계획 수립을 자연어로 요청</figcaption></figure>
+  <figure><img src="/assets/img/keeping/screens/08_vendors.jpg" alt="거래처 관리" loading="lazy"><figcaption><b>거래처 관리</b>: 거래처 계좌 · 취급 품목 · 단가 등록</figcaption></figure>
+  <figure><img src="/assets/img/keeping/screens/09_recipes.jpg" alt="레시피" loading="lazy"><figcaption><b>레시피</b>: 메뉴별 재료 구성(BOM). POS 판매 시 이 기준으로 재고 차감</figcaption></figure>
+  <figure><img src="/assets/img/keeping/screens/10_sales.jpg" alt="판매량 입력" loading="lazy"><figcaption><b>판매량 입력</b>: POS 연동 전 수동 판매 입력. 재고 차감과 수요 학습 데이터로 반영</figcaption></figure>
+  <figure><img src="/assets/img/keeping/screens/11_store.jpg" alt="내 가게 관리" loading="lazy"><figcaption><b>내 가게 관리</b>: 업종 · 좌석 수 · 상권 유형 등 수요예측에 쓰이는 매장 정보</figcaption></figure>
+  <figure><img src="/assets/img/keeping/screens/12_profile.jpg" alt="프로필" loading="lazy"><figcaption><b>프로필</b>: 계정 · 매장 · 지역 설정</figcaption></figure>
 </div>
 
 ## 아키텍처
 
 <figure class="chart">
   <img src="/assets/img/keeping/architecture.jpg" alt="Keeping 시스템 아키텍처" loading="lazy">
-  <figcaption>모바일(Expo) — HTTP 클라이언트 — 백엔드(FastAPI + MCP 서버 + AI 모델) — DB(Supabase PostgreSQL) — 외부 API(Gemini · OpenWeather · Kakao · KAMIS)</figcaption>
+  <figcaption>모바일(Expo) → HTTP 클라이언트 → 백엔드(FastAPI + MCP 서버 + AI 모델) → DB(Supabase PostgreSQL) → 외부 API(Gemini · OpenWeather · Kakao · KAMIS)</figcaption>
 </figure>
 
 **핵심 데이터 흐름**
@@ -133,7 +133,7 @@ order_qty     = max(demand_order, safety_order)
 
 ## 수요예측 모델
 
-**Model A — 혼잡도 예측 → 발주량 계산**
+**Model A: 혼잡도 예측 → 발주량 계산**
 
 | 항목 | 내용 |
 |------|------|
@@ -145,7 +145,7 @@ order_qty     = max(demand_order, safety_order)
 
 <figure class="chart">
   <img src="/assets/img/keeping/model_metrics.png" alt="수요예측 모델 성능 지표" loading="lazy">
-  <figcaption>Model A 성능 지표와 피처 중요도 — POS 판매량 lag가 가장 큰 영향</figcaption>
+  <figcaption>Model A 성능 지표와 피처 중요도: POS 판매량 lag가 가장 큰 영향</figcaption>
 </figure>
 
 발주량은 "혼잡도 × 좌석 수 = 예상 방문객 수 → 레시피 1인당 재료 × 방문객 = 예상 소비량 → 예상 소비량 − 사용 가능한 현재고 = 발주량" 순서로 계산됩니다.
