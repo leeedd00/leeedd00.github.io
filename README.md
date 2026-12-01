@@ -14,7 +14,6 @@
 | `_data/education.yml` | Education 페이지 |
 | `_awards/*.md` | 수상/자격증 하나 = 파일 하나. 카드와 상세 페이지가 자동 생성됨 |
 | `_data/skills.yml` | 기술 스택 |
-| `_data/jobs.yml` | 관심 직무 |
 | `assets/img/` | 프로젝트 썸네일 (`assets/img/awards/`에 상장 · 수상 사진) |
 | `assets/css/style.css` | 디자인 |
 
