@@ -10,7 +10,7 @@ title: About Me
     <a class="btn sm c-linkedin" href="https://www.linkedin.com/in/%EB%8F%99%EA%B1%B4-%EC%9D%B4-5b73753a5/" target="_blank" rel="noopener">LinkedIn ↗</a>
   </p>
   <h1>안녕하세요,<br>이동건 (Ethan) 입니다.</h1>
-  <p class="hero-sub">경상국립대학교 유통물류학 & 컴퓨터공학 복수전공</p>
+  <p class="hero-sub">경상국립대학교 스마트유통물류학과 & 컴퓨터공학 복수전공</p>
   <p class="links">
     <a class="btn primary" href="{{ '/projects/' | relative_url }}">프로젝트 보기</a>
   </p>
@@ -20,16 +20,16 @@ title: About Me
 <section class="section">
   <h2>소개</h2>
   <div class="prose">
-    <p>유통물류학과 컴퓨터공학을 함께 공부하며 <b>"물류의 문제를 코드와 데이터로 푸는 사람"</b>이 되려고 합니다.</p>
-    <p>소규모 식당의 재고를 지켜보고 발주 초안까지 만들어 주는 <a href="/projects/keeping/">Keeping</a>을 웹에서 모바일 앱까지 두 번 만들었습니다. 판단은 수요예측 모델이 하고 LLM은 설명만 하게 구조를 바꿔 비용과 안정성을 함께 잡았고, Purdue University 연구 프로그램에서는 예측을 최적화로 잇는 프로젝트를 했습니다.</p>
-    <p>창업동아리 대표와 창업탐색팀 팀장으로 기획도 해 본 만큼, 현장의 언어와 개발자의 언어를 둘 다 쓰는 사람으로 재고 · 발주 · 수요예측 문제를 실제 서비스로 만들고 싶습니다.</p>
+    <p><b>현장의 비효율을 데이터와 최적화 시스템으로 풀어내는 사람</b>이 되고자 합니다.</p>
+    <p>유통 · 물류 도메인 지식과 컴퓨터공학 역량을 결합해 데이터 예측을 실제 운영의 의사결정으로 연결하는 솔루션을 고민합니다. 소규모 식당 재고 · 발주 비서 <a href="/projects/keeping/">Keeping</a>을 개발하고, Purdue 연구 프로그램에서 예측과 수리적 최적화를 결합하는 방법론을 연구했습니다.</p>
+    <p>창업동아리 대표와 창업탐색팀 팀장으로 문제 정의와 서비스 기획 · 리딩을 맡아 왔습니다.</p>
   </div>
 </section>
 
 <section class="section">
   <h2>관심 분야</h2>
   <p class="tags">
-    <span class="tag lg">BigData</span><span class="tag lg">AI Agent</span><span class="tag lg">Computer Engineering</span><span class="tag lg">Distribution & Logistics</span>
+    <span class="tag lg">Distribution & Logistics</span><span class="tag lg">Big Data</span><span class="tag lg">AI Agent</span><span class="tag lg">Optimization</span>
   </p>
 </section>
 
