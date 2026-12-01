@@ -1,6 +1,6 @@
 ---
 title: 2024 창업교과목 연계 아이디어톤 장려상 — AI 건강관리 플랫폼 「APT」
-order: 3
+order: 5
 category: 수상
 rank: 장려상
 when: 2024.11

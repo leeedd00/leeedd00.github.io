@@ -1,6 +1,6 @@
 ---
 title: 동남권 창업동아리 시제품 품평회 특별상 · 장려상 — 영양소 양갱 「SS」
-order: 1
+order: 4
 category: 수상
 rank: 특별상 · 장려상
 when: 2024.12

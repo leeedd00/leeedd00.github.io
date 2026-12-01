@@ -1,6 +1,6 @@
 ---
 title: GNU 창업탐색팀 20+ 우수상 — 칵테일 키트 「진酒에」
-order: 2
+order: 3
 category: 수상
 rank: 우수상
 when: 2025.02

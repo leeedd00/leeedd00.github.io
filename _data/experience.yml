@@ -1,10 +1,28 @@
 # 경험 타임라인 (최신순). type: 연구 / 프로젝트 / 학생회 / 동아리 / 인턴 등 자유롭게
+- period: 2026.11
+  type: 경진대회
+  title: 2026 동남권 대학생 창업 & 아이디어톤 경진대회 최우수상 — AI 행사 운영 플랫폼 ON:CUE
+  org: 팀 에스플러스 (SPLUS+) · 팀장
+  detail: 스태프 휴대폰이 무전기가 되고, 말한 내용을 AI가 돌발 상황 카드로 정리해 공공 안전 기준 순서로 인력 재배치를 제안하는 플랫폼. FastAPI · WebSocket · faster-whisper · Qwen2.5(Ollama)로 3주 반 만에 MVP를 만들고 실제 휴대폰으로 시험
+  link: /awards/dongnam-startup-2026/
+- period: 2026.11
+  type: 창업
+  title: 제24회 경상국립대학교 로켓피치 경연대회 최우수상 — 생분해성 에기 블루루프
+  org: 팀 응에응에 · 데이터 · 시장 분석
+  detail: 몸통(PBS)과 바늘 · 고리(Mg 합금)까지 분해되는 특허 출원 에기를 사업 아이템으로 다듬어 시장 규모 · 가격 · 원가 · 손익분기 분석을 맡음
+  link: /awards/rocket-pitch-2026/
 - period: 2026.09
   type: 경진대회
-  title: 위아공작기계 AI 경진대회 대상 — 스핀들 진동 양불 판정 AI
+  title: 제조 빅데이터 분석 경진대회 대상 — 스핀들 진동 양불 판정 AI
   org: 팀 팩토리해커
   detail: 3축 진동 raw 244개만으로 양불 판정. FFT · 포락선 · 베어링 결함차수로 303차원 특징을 만들고 베이지안 로지스틱 회귀 + 판정 규칙으로 NG 놓침 0, 사람이 못 잡은 불량 21건 전부 검출
   link: /awards/wia-2026/
+- period: 2026.07
+  type: 창업
+  title: 정부 창업 지원 프로그램 「모두의 창업」 2026년 1차 1라운드 선발 — Keeping
+  org: 모두의 창업 (modoo.or.kr)
+  detail: 소규모 식당용 AI 매장 비서 Keeping으로 지원. 웹 1차 → 모바일 2차 고도화 → 린스타트업 MVP 검증을 거친 아이템으로 1라운드 선발
+  link: /projects/keeping/
 - period: 2026.06 – 2026.07
   type: 연구
   title: Purdue University 빅데이터 해외 연구 프로그램
