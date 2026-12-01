@@ -35,11 +35,9 @@ title: About Me
 
 <section class="section">
   <h2>관심 직무</h2>
-  <div class="grid-2">
-    {% for j in site.data.jobs %}
-    <div class="box"><h3>{{ j.title }}</h3><p>{{ j.why }}</p></div>
-    {% endfor %}
-  </div>
+  <p class="tags">
+    <span class="tag lg">물류 데이터 · AI 개발 (수요예측 · 최적화)</span><span class="tag lg">물류 시스템 개발 (WMS / ERP)</span><span class="tag lg">SCM · 수요기획 · 재고관리</span>
+  </p>
 </section>
 
 <section class="section">
