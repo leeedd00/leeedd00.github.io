@@ -63,7 +63,10 @@ p { margin: 0 0 .75rem; }
 .nav nav a { color: var(--muted); }
 .nav nav a:hover { color: var(--fg); text-decoration: none; }
 
-.hero { padding: 4.5rem 0 3rem; }
+.hero { padding: 4.5rem 0 3rem; display: flex; align-items: center; justify-content: space-between; gap: 2.5rem; }
+.hero-text { min-width: 0; }
+.hero-photo { flex: 0 0 auto; width: 200px; height: auto; border-radius: 14px; border: 1px solid var(--line); }
+@media (max-width: 860px) { .hero { flex-direction: column-reverse; align-items: flex-start; gap: 1.5rem; padding-top: 2.5rem; } .hero-photo { width: 140px; } }
 .hero-sub { color: var(--muted); }
 .eyebrow { color: var(--accent); font-weight: 600; font-size: .85rem; letter-spacing: .04em; text-transform: uppercase; margin-bottom: .5rem; }
 .lead { font-size: 1.15rem; color: var(--fg); max-width: 60ch; }

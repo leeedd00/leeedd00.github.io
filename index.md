@@ -4,6 +4,7 @@ title: About Me
 ---
 
 <section class="hero">
+<div class="hero-text">
   <p class="links contact-row">
     <a class="btn sm c-mail" href="mailto:{{ site.author.email }}">✉ Email</a>
     <a class="btn sm c-github" href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener">GitHub ↗</a>
@@ -14,7 +15,8 @@ title: About Me
   <p class="links">
     <a class="btn primary" href="{{ '/projects/' | relative_url }}">프로젝트 보기</a>
   </p>
-
+</div>
+<img class="hero-photo" src="{{ '/assets/img/profile.jpg' | relative_url }}" alt="이동건 증명사진" width="591" height="787">
 </section>
 
 <section class="section">
