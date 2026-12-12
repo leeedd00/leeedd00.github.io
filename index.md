@@ -23,7 +23,7 @@ title: About Me
   <h2>소개</h2>
   <div class="prose">
     <p><b>현장의 비효율을 데이터와 최적화 시스템으로 풀어내는 사람</b>이 되고자 합니다.</p>
-    <p>유통 · 물류 도메인 지식과 컴퓨터공학 역량을 결합해 데이터 예측을 실제 운영의 의사결정으로 연결하는 솔루션을 고민합니다. 소규모 식당 재고 · 발주 비서 <a href="/projects/keeping/">Keeping</a>을 개발하고, Purdue 연구 프로그램에서 예측과 수리적 최적화를 결합하는 방법론을 연구했습니다.</p>
+    <p>유통 · 물류 도메인 지식과 컴퓨터공학 역량을 결합해 데이터 예측을 실제 운영의 의사결정으로 연결하는 솔루션을 고민합니다. 소규모 식당 재고 · 발주 비서 Keeping을 개발하고, Purdue 연구 프로그램에서 예측과 수리적 최적화를 결합하는 방법론을 연구했습니다.</p>
   </div>
 </section>
 
@@ -45,13 +45,4 @@ title: About Me
       <li>SCM · 수요기획 (재고 · 발주 계획)</li>
     </ul>
   </div>
-</section>
-
-<section class="section">
-  <h2>최근 프로젝트</h2>
-  <div class="grid-3">
-    {% assign projects = site.projects | sort: "order" %}
-    {% for p in projects limit: 3 %}{% include project-card.html p=p %}{% endfor %}
-  </div>
-  <p class="more"><a href="{{ '/projects/' | relative_url }}">전체 프로젝트 보기 →</a></p>
 </section>

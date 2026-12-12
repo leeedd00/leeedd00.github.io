@@ -5,7 +5,7 @@ roles: [ML, Data]
 category: 데이터 분석 · 머신러닝 · 최적화
 summary: 미국 2,600개 카운티 35년 기후·토양 데이터로 작물 수확량을 예측하고, +2℃ 온난화 시 어느 카운티에 무엇을 심어야 손실을 최소화하는지 메타휴리스틱으로 최적화한 Purdue 해외 연구 프로그램 팀 프로젝트
 period: 2026.06 – 2026.07
-role: "( 확인: 예) 데이터 전처리 · 수확량 예측 모델 · 기후 시나리오 생성 )"
+role: 데이터 전처리 · EDA · 수확량 예측 모델 · 온난화 시나리오 생성
 team: 4인 팀 (Team 07)
 stack: [Python, Pandas, scikit-learn, LightGBM, Genetic Algorithm, Simulated Annealing, Tabu Search, Matplotlib]
 thumbnail: /assets/img/purdue/certificate.jpg
@@ -14,9 +14,6 @@ photos:
     caption: "ML 발표: 옥수수 수확량의 기술 추세와 연도별 기상 충격 분리"
   - src: /assets/img/purdue/optimization_talk.jpg
     caption: "최적화 발표: Metaheuristics for Optimizing Crop Reallocation Under Climate Change (Team 07)"
-links:
-  - label: GitHub
-    url: "( 빈칸: 팀 코드 저장소 URL )"
 ---
 
 ## 프로그램 개요
@@ -92,14 +89,10 @@ links:
 
 ## 내가 맡은 부분
 
-( 확인 필요: 아래는 남아 있는 코드와 보고서를 근거로 정리한 초안입니다. 실제 담당과 다르면 고쳐 주세요. )
-
 - 5종 원자료 병합·결측 복원·피처 엔지니어링 및 EDA (온도·토양 상관분석 보고서 작성)
 - 옥수수 수확량 예측 모델 비교 (선형회귀 · 랜덤포레스트 · 그래디언트 부스팅, 연도 분할 vs 무작위 분할 검증)
 - +ΔT 온난화 시나리오 생성 스크립트 구현 (온도 분포 이동, 외삽 위험 카운티 표시)
 - 시계열 접근 타당성 진단 (추세·지역 효과 제거 후 잔차 자기상관 검정)
-- ( 빈칸: 최적화 파트에서 맡은 부분 )
-- ( 빈칸: 발표에서 맡은 파트 )
 
 ## 배운 점
 

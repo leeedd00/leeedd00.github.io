@@ -6,7 +6,7 @@ category: 창업 · 외주 프로젝트 관리
 summary: 2025 동남권 린스타트업 스쿨에 팀 Autoful로 참여해 외주 용역비로 안드로이드 재고관리 앱 MVP 제작을 발주했습니다. 과업지시서 작성부터 개발사 검수, APK · 소스코드 인수까지 발주자 역할을 맡았습니다
 period: 2025.11 – 2025.12
 role: 과업지시서 작성 · 요구사항 정의 · 개발사 커뮤니케이션 · 산출물 검수 · 인수
-team: "팀 Autoful ( 빈칸: 인원 )"
+team: 팀 Autoful
 stack: [과업지시서, 요구사항 정의, 외주 관리, 안드로이드 MVP]
 thumbnail: /assets/img/keeping/autoful_mvp.jpg
 ---

@@ -5,7 +5,7 @@ roles: [AI, Backend, Web]
 category: 웹 플랫폼 · 수요예측
 summary: 소상공인의 수기 재고관리와 카톡 · 전화 발주 문제를 풀기 위한 웹 플랫폼. 도매시장 시세를 매장 단위 수요로 바꾸는 5단계 전처리 파이프라인과 앙상블 수요예측 모델(MAPE 29% → 16%)을 만들었습니다
 period: 2025.09 – 2025.12
-role: "( 확인: 수요예측 데이터 파이프라인 · 모델 / 백엔드 / 웹 화면 중 맡은 부분 )"
+role: 수요예측 데이터 파이프라인 · 앙상블 모델
 team: 3인 팀 (E조)
 stack: [Python, FastAPI, XGBoost · LightGBM · RandomForest, Gemini API, KAMIS · 기상청 · CSI API, 네이버 검색 트렌드]
 thumbnail: /assets/img/keeping/web/purchase.jpg
