@@ -8,10 +8,9 @@
 | 파일 | 수정할 때 |
 |------|-----------|
 | `index.md` | About Me 페이지 |
-| `experience.md` `education.md` `projects.md` `awards.md` | 각 메뉴 페이지. 보통 건드릴 일 없음 (내용은 `_data/`에서) |
+| `experience.md` `projects.md` `awards.md` | 각 메뉴 페이지. 보통 건드릴 일 없음 (내용은 `_data/`에서) |
 | `_projects/*.md` | 프로젝트 하나 = 파일 하나. 카드와 상세 페이지가 자동 생성됨 |
-| `_data/experience.yml` | Experience 페이지 (프로젝트 · 연구 · 동아리 · 학생회 등 전체 타임라인, `type`으로 구분) |
-| `_data/education.yml` | Education 페이지 |
+| `_data/experience.yml` | Experience 페이지 (학력 · 프로젝트 · 연구 · 동아리 · 학생회 타임라인, `type`으로 구분. 수상은 `_awards/`에만) |
 | `_awards/*.md` | 수상/자격증 하나 = 파일 하나. 카드와 상세 페이지가 자동 생성됨 |
 | `assets/img/` | 프로젝트 썸네일 (`assets/img/awards/`에 상장 · 수상 사진) |
 | `assets/css/style.css` | 디자인 |

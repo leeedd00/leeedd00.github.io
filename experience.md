@@ -1,6 +1,6 @@
 ---
 title: Experience
-subtitle: 프로젝트 · 연구 · 활동 경험
+subtitle: 학력 · 프로젝트 · 연구 · 활동
 ---
 
 <ol class="timeline">
