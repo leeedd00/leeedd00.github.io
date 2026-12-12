@@ -40,6 +40,7 @@ title: About Me
     <ul>
       <li>데이터 분석가 · 데이터 사이언티스트 (물류 수요예측 · 최적화)</li>
       <li>AI 엔지니어 (예측 · 추천 모델을 서비스 기능으로 구현)</li>
+      <li>FDE (Forward Deployed Engineer) · 신규 서비스 개발 (현장 문제 정의부터 MVP 구축까지)</li>
       <li>물류 시스템 개발자 (WMS · ERP)</li>
       <li>SCM · 수요기획 (재고 · 발주 계획)</li>
     </ul>
