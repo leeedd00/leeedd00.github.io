@@ -24,7 +24,6 @@ title: About Me
   <div class="prose">
     <p><b>현장의 비효율을 데이터와 최적화 시스템으로 풀어내는 사람</b>이 되고자 합니다.</p>
     <p>유통 · 물류 도메인 지식과 컴퓨터공학 역량을 결합해 데이터 예측을 실제 운영의 의사결정으로 연결하는 솔루션을 고민합니다. 소규모 식당 재고 · 발주 비서 <a href="/projects/keeping/">Keeping</a>을 개발하고, Purdue 연구 프로그램에서 예측과 수리적 최적화를 결합하는 방법론을 연구했습니다.</p>
-    <p>창업동아리 대표와 창업탐색팀 팀장으로 문제 정의와 서비스 기획 · 리딩을 맡아 왔습니다.</p>
   </div>
 </section>
 
@@ -37,18 +36,14 @@ title: About Me
 
 <section class="section">
   <h2>관심 직무</h2>
-  <p class="tags">
-    <span class="tag lg">물류 데이터 · AI 개발 (수요예측 · 최적화)</span><span class="tag lg">물류 시스템 개발 (WMS / ERP)</span><span class="tag lg">SCM · 수요기획 · 재고관리</span>
-  </p>
-</section>
-
-<section class="section">
-  <h2>기술 스택</h2>
-  <dl class="skills">
-    {% for g in site.data.skills %}
-    <div><dt>{{ g.group }}</dt><dd>{% for s in g.items %}<span class="tag">{{ s }}</span>{% endfor %}</dd></div>
-    {% endfor %}
-  </dl>
+  <div class="prose">
+    <ul>
+      <li>데이터 분석가 · 데이터 사이언티스트 (물류 수요예측 · 최적화)</li>
+      <li>AI 엔지니어 (예측 · 추천 모델을 서비스 기능으로 구현)</li>
+      <li>물류 시스템 개발자 (WMS · ERP)</li>
+      <li>SCM · 수요기획 (재고 · 발주 계획)</li>
+    </ul>
+  </div>
 </section>
 
 <section class="section">

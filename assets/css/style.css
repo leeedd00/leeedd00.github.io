@@ -78,10 +78,6 @@ p { margin: 0 0 .75rem; }
 .box { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.25rem; }
 
 .tag { display: inline-block; background: var(--tag-bg); color: var(--tag-fg); border-radius: 999px; padding: .15rem .65rem; font-size: .8rem; font-weight: 600; margin: 0 .35rem .35rem 0; }
-.skills div { display: grid; grid-template-columns: 160px 1fr; gap: .5rem 1rem; padding: .6rem 0; border-bottom: 1px dashed var(--line); }
-.skills dt { font-weight: 700; color: var(--muted); }
-.skills dd { margin: 0; }
-@media (max-width: 560px) { .skills div { grid-template-columns: 1fr; } }
 
 .card { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; color: var(--fg); transition: transform .15s, box-shadow .15s; }
 .card:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(0,0,0,.08); text-decoration: none; }

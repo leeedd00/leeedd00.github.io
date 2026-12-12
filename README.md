@@ -13,7 +13,6 @@
 | `_data/experience.yml` | Experience 페이지 (프로젝트 · 연구 · 동아리 · 학생회 등 전체 타임라인, `type`으로 구분) |
 | `_data/education.yml` | Education 페이지 |
 | `_awards/*.md` | 수상/자격증 하나 = 파일 하나. 카드와 상세 페이지가 자동 생성됨 |
-| `_data/skills.yml` | 기술 스택 |
 | `assets/img/` | 프로젝트 썸네일 (`assets/img/awards/`에 상장 · 수상 사진) |
 | `assets/css/style.css` | 디자인 |
 
